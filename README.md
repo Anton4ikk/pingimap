@@ -10,7 +10,7 @@
 
 *Built with Docker, SvelteKit, and Fastify*
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](docker-compose.yml)
 [![Node.js](https://img.shields.io/badge/node-20+-green.svg)](package.json)
 
@@ -309,7 +309,7 @@ curl http://localhost:3001/api/services
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) file for details.
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
 
 ## 🙏 Acknowledgments
 
